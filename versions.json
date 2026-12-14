@@ -12,6 +12,15 @@
   ],
   "woofplay": [
     {
+      "version": "2.1",
+      "buildVersion": "63",
+      "date": "2026-12-14T13:22:25+00:00",
+      "size": 44879898,
+      "downloadURL": "https://github.com/LaskyWolf/flarestore/releases/download/woofplay-2.1/woofplay-2.1.ipa",
+      "localizedDescription": "Like, Dislike and Watch Later stickers, sorting on every playlist, countdowns to premieres, Woof Recap and sync. Full notes: https://github.com/LaskyWolf/WoofPlay/releases/tag/v2.1",
+      "minOSVersion": "26.0"
+    },
+    {
       "version": "1.7",
       "buildVersion": "44",
       "date": "2026-11-27T12:45:01+00:00",
