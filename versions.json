@@ -21,6 +21,15 @@
   ],
   "woofplay": [
     {
+      "version": "2.1.1",
+      "buildVersion": "66",
+      "date": "2026-12-18T16:47:10+00:00",
+      "size": 131962987,
+      "downloadURL": "https://github.com/LaskyWolf/flarestore/releases/download/woofplay-2.1.1/woofplay-2.1.1.ipa",
+      "localizedDescription": "59 accent colours from Woof Music with matching app icons, Lock Screen pictures for videos, streams and Shorts, and animated tab icons. Full notes: https://github.com/LaskyWolf/WoofPlay/releases/tag/v2.1.1",
+      "minOSVersion": "26.0"
+    },
+    {
       "version": "2.1",
       "buildVersion": "63",
       "date": "2026-12-14T13:22:25+00:00",
