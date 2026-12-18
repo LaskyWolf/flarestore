@@ -1,6 +1,15 @@
 {
   "woofmusic": [
     {
+      "version": "2.1.1",
+      "buildVersion": "259",
+      "date": "2026-12-18T15:14:43+00:00",
+      "size": 155559947,
+      "downloadURL": "https://github.com/LaskyWolf/flarestore/releases/download/woofmusic-2.1.1/woofmusic-2.1.1.ipa",
+      "localizedDescription": "Liquid Glass, 59 accent colours, a new share card studio, and the desktop's fixes and features. Full notes: https://github.com/LaskyWolf/WoofMusic/releases/tag/v2.1.1",
+      "minOSVersion": "26.2"
+    },
+    {
       "version": "1.6.1",
       "buildVersion": "228",
       "date": "2026-11-27T12:44:38+00:00",
