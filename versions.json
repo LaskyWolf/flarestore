@@ -1,6 +1,15 @@
 {
   "woofmusic": [
     {
+      "version": "2.3",
+      "buildVersion": "274",
+      "date": "2026-12-27T19:20:29+00:00",
+      "size": 176041565,
+      "downloadURL": "https://github.com/LaskyWolf/flarestore/releases/download/woofmusic-2.3/woofmusic-2.3.ipa",
+      "localizedDescription": "Color pages, title fonts, animated covers, uploads to your library and Add Songs to Top. Full notes: https://github.com/LaskyWolf/WoofMusic/releases/tag/v2.3",
+      "minOSVersion": "26.2"
+    },
+    {
       "version": "2.1.1",
       "buildVersion": "259",
       "date": "2026-12-18T15:14:43+00:00",
