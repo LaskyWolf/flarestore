@@ -21,6 +21,15 @@
   ],
   "woofplay": [
     {
+      "version": "2.2",
+      "buildVersion": "71",
+      "date": "2026-12-27T16:05:46+00:00",
+      "size": 132448580,
+      "downloadURL": "https://github.com/LaskyWolf/flarestore/releases/download/woofplay-2.2/woofplay-2.2.ipa",
+      "localizedDescription": "Twitch streams keep playing during ads, YouTube's promoted videos are gone, and YouTube links are tested before they play. Full notes: https://github.com/LaskyWolf/WoofPlay/releases/tag/v2.2",
+      "minOSVersion": "26.0"
+    },
+    {
       "version": "2.1.1",
       "buildVersion": "66",
       "date": "2026-12-18T16:47:10+00:00",
